@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Koh Santepheap', ui-serif, Georgia, serif;
+
+    --color-cream: #FAF6ED;
+    --color-sand: #FAF6ED;
+    --color-maroon: #72231C;       /* Tambahan agar bg-maroon tidak error */
+    --color-maroon-dark: #72231C;
+    --color-teal-fest: #065245;
+    --color-orange-fest: #EAA44F;
+}
+
+@import './components/tombol.css';
+@import './components/kartu-event.css';
+@import './components/navbar.css';

@@ -1,0 +1,6 @@
+@layer components {
+    .btn { @apply inline-block rounded-full px-4 py-1 text-sm; }
+    .btn-primary { @apply bg-orange-fest text-white; }
+    .btn-outline { @apply border border-maroon-dark; }
+    .badge-kategori { @apply inline-block self-start rounded bg-maroon px-2 py-0.5 text-xs text-white; }
+}

@@ -1,0 +1,8 @@
+@layer components {
+    .kartu-event { @apply flex flex-col overflow-hidden rounded-2xl bg-white shadow; }
+    .kartu-event-poster { @apply h-64 w-full object-cover; }
+    .kartu-event-kosong { @apply flex h-64 items-center justify-center bg-maroon px-4 text-center font-serif text-lg text-cream; }
+    .kartu-event-isi { @apply flex flex-1 flex-col gap-2 p-4 text-xs; }
+    .kartu-event-judul { @apply text-sm font-semibold; }
+    .kartu-event-tombol { @apply mt-auto rounded-full border border-maroon py-1 text-center hover:bg-maroon hover:text-white; }
+}
